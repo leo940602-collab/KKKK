@@ -5,9 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="KKKcase 客製化手機殼，將喜歡的照片與色彩做成每天陪伴你的手機殼。"
+      content="KKKcase 客製化手機殼，將喜歡的照片、文字與色彩做成每天陪伴你的防摔手機殼。支援 iPhone 17/16/15、Samsung S26/S25、Google Pixel 全系列。"
     />
     <meta name="theme-color" content="#f6f4ef" />
+    <meta property="og:title" content="KKKcase｜把喜歡的日常，做成手機殼" />
+    <meta
+      property="og:description"
+      content="簡單三步驟，上傳照片、挑選底色與材質，即時預覽你的專屬手機殼。"
+    />
+    <meta property="og:type" content="website" />
     <title>KKKcase｜把喜歡的日常，做成手機殼</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,16 +25,27 @@
     <script src="store.js" defer></script>
   </head>
   <body>
-    <div class="store-promo">讓喜歡的照片，變成每天的陪伴 <span>客製化手機殼・為你製作</span></div>
+    <div class="store-promo">
+      讓喜歡的照片，變成每天的陪伴 <span>滿 NT$ 990 免運・客製化為你製作</span>
+    </div>
+
     <header class="store-header">
       <nav class="store-nav" aria-label="主要導覽">
-        <a class="store-logo" href="#home" aria-label="KKKcase 首頁">KKKcase<span>®</span></a>
+        <a class="store-logo" href="#home" aria-label="KKKcase 首頁">
+          KKKcase<span>®</span>
+        </a>
         <div class="store-nav-links">
           <a href="#customize">開始客製</a>
           <a href="#collection">人氣款式</a>
           <a href="#how">製作流程</a>
+          <a href="#faq">常見問題</a>
         </div>
-        <button class="store-cart-button" type="button" aria-controls="cart-panel" aria-expanded="false">
+        <button
+          class="store-cart-button"
+          type="button"
+          aria-controls="cart-panel"
+          aria-expanded="false"
+        >
           購物袋 <span class="cart-count" aria-live="polite">0</span>
         </button>
       </nav>
@@ -40,14 +57,19 @@
           <p class="store-eyebrow"><span></span> YOUR PHOTO, YOUR CASE</p>
           <h1>把喜歡的日常，<br />變成<span>隨身風景。</span></h1>
           <p class="store-hero-description">
-            一張照片、一句話，或一種專屬於你的顏色。用簡單幾步，做一個真正像你的手機殼。
+            一張照片、一句話，或一種專屬於你的顏色。支援 iPhone、Samsung、Google
+            Pixel 多種型號，簡單幾步，做一個真正像你的手機殼。
           </p>
           <div class="store-hero-actions">
-            <a class="store-button store-button-dark" href="#customize">設計我的手機殼 <span aria-hidden="true">↗</span></a>
-            <span class="store-note">預覽你的設計，再決定是否加入購物袋</span>
+            <a class="store-button store-button-dark" href="#customize">
+              設計我的手機殼 <span aria-hidden="true">↗</span>
+            </a>
+            <span class="store-note">即時預覽設計，滿意再加入購物袋</span>
           </div>
           <div class="store-hero-points">
-            <span>✳ 簡單上傳照片</span><span>✳ 即時預覽效果</span><span>✳ 為你製作</span>
+            <span>✳ 軍規防摔邊框</span>
+            <span>✳ 即時預覽效果</span>
+            <span>✳ 支援 MagSafe 磁吸</span>
           </div>
         </div>
         <div class="store-hero-art" aria-label="客製化手機殼示意圖">
@@ -61,91 +83,339 @@
           </div>
           <div class="hero-caption">ONE OF ONE <span>✳</span> MADE BY YOU</div>
         </div>
-        <a class="store-scroll" href="#customize">SCROLL TO MAKE YOURS <span>↓</span></a>
+        <a class="store-scroll" href="#customize">
+          SCROLL TO MAKE YOURS <span>↓</span>
+        </a>
       </section>
 
       <section class="store-benefits" aria-label="商品特色">
-        <div><span class="benefit-icon">✳</span><p><strong>你的照片</strong><br />打造專屬圖案</p></div>
-        <div><span class="benefit-icon">◉</span><p><strong>簡單預覽</strong><br />設計所見即所得</p></div>
-        <div><span class="benefit-icon">♡</span><p><strong>送禮自用</strong><br />把回憶帶在身邊</p></div>
-        <div><span class="benefit-icon">↗</span><p><strong>安心挑選</strong><br />下單前確認款式</p></div>
+        <div>
+          <span class="benefit-icon">✳</span>
+          <p><strong>高解析印刷</strong><br />色彩飽滿不易褪色</p>
+        </div>
+        <div>
+          <span class="benefit-icon">◉</span>
+          <p><strong>簡單預覽</strong><br />設計所見即所得</p>
+        </div>
+        <div>
+          <span class="benefit-icon">♡</span>
+          <p><strong>送禮自用</strong><br />把回憶帶在身邊</p>
+        </div>
+        <div>
+          <span class="benefit-icon">↗</span>
+          <p><strong>安心挑選</strong><br />全館滿額免運費</p>
+        </div>
       </section>
 
       <section class="customizer-section" id="customize">
         <div class="store-section-heading">
-          <p class="store-eyebrow">MAKE IT YOURS · 01—03</p>
+          <p class="store-eyebrow">MAKE IT YOURS · 01—05</p>
           <h2>從一張照片開始<span>。</span></h2>
-          <p>選擇手機型號、上傳喜歡的照片，看看專屬於你的樣子。</p>
+          <p>選擇手機型號、款式材質與底色，上傳喜歡的照片或加上一句話。</p>
         </div>
+
         <div class="customizer-card">
           <div class="customizer-preview" id="case-preview">
-            <div class="preview-label">LIVE PREVIEW <span>即時示意</span></div>
+            <div class="preview-label">
+              LIVE PREVIEW <span>即時示意</span>
+            </div>
             <div class="preview-case">
               <div class="preview-camera"><i></i><i></i><i></i></div>
               <div class="preview-art" id="preview-art">
-                <span class="preview-placeholder">你的照片<br /><small>將在這裡呈現</small></span>
+                <span class="preview-placeholder">
+                  你的照片<br /><small>將在這裡呈現</small>
+                </span>
                 <img id="uploaded-image" alt="上傳圖片預覽" hidden />
+                <span class="preview-custom-text" id="preview-custom-text" hidden></span>
               </div>
               <div class="preview-cutout"></div>
             </div>
-            <p class="preview-caption">預覽僅供設計參考，實際商品以成品為準</p>
+            <div class="preview-tools" id="preview-tools">
+              <button
+                type="button"
+                class="preview-clear-btn"
+                id="clear-photo-btn"
+                hidden
+              >
+                移除照片 ×
+              </button>
+            </div>
+            <p class="preview-caption">
+              預覽僅供設計參考，鏡頭孔位與實際尺寸依所選型號為準
+            </p>
           </div>
+
           <form class="customizer-controls" id="customizer-form">
-            <div class="step-label"><span>01</span><label for="phone-model">選擇手機型號</label></div>
+            <div class="step-label">
+              <span>01</span><label for="phone-model">選擇手機型號</label>
+            </div>
             <select id="phone-model" name="model" required>
               <option value="">請選擇你的手機</option>
-              <option>iPhone 16 Pro</option>
-              <option>iPhone 16</option>
-              <option>iPhone 15 Pro</option>
-              <option>iPhone 15</option>
-              <option>Samsung Galaxy S25</option>
-              <option>其他型號（下單前確認）</option>
+
+              <optgroup label="Apple iPhone 17 系列">
+                <option value="iPhone 17 Pro Max">iPhone 17 Pro Max</option>
+                <option value="iPhone 17 Pro">iPhone 17 Pro</option>
+                <option value="iPhone 17 Air">iPhone 17 Air</option>
+                <option value="iPhone 17">iPhone 17</option>
+              </optgroup>
+
+              <optgroup label="Apple iPhone 16 系列">
+                <option value="iPhone 16 Pro Max">iPhone 16 Pro Max</option>
+                <option value="iPhone 16 Pro">iPhone 16 Pro</option>
+                <option value="iPhone 16 Plus">iPhone 16 Plus</option>
+                <option value="iPhone 16">iPhone 16</option>
+                <option value="iPhone 16e">iPhone 16e</option>
+              </optgroup>
+
+              <optgroup label="Apple iPhone 15 系列">
+                <option value="iPhone 15 Pro Max">iPhone 15 Pro Max</option>
+                <option value="iPhone 15 Pro">iPhone 15 Pro</option>
+                <option value="iPhone 15 Plus">iPhone 15 Plus</option>
+                <option value="iPhone 15">iPhone 15</option>
+              </optgroup>
+
+              <optgroup label="Apple iPhone 14 / 13 系列">
+                <option value="iPhone 14 Pro Max">iPhone 14 Pro Max</option>
+                <option value="iPhone 14 Pro">iPhone 14 Pro</option>
+                <option value="iPhone 14 Plus">iPhone 14 Plus</option>
+                <option value="iPhone 14">iPhone 14</option>
+                <option value="iPhone 13 Pro Max">iPhone 13 Pro Max</option>
+                <option value="iPhone 13 Pro">iPhone 13 Pro</option>
+                <option value="iPhone 13">iPhone 13</option>
+              </optgroup>
+
+              <optgroup label="Samsung Galaxy S 系列">
+                <option value="Samsung Galaxy S26 Ultra">Samsung Galaxy S26 Ultra</option>
+                <option value="Samsung Galaxy S26+">Samsung Galaxy S26+</option>
+                <option value="Samsung Galaxy S26">Samsung Galaxy S26</option>
+                <option value="Samsung Galaxy S25 Ultra">Samsung Galaxy S25 Ultra</option>
+                <option value="Samsung Galaxy S25+">Samsung Galaxy S25+</option>
+                <option value="Samsung Galaxy S25">Samsung Galaxy S25</option>
+                <option value="Samsung Galaxy S24 Ultra">Samsung Galaxy S24 Ultra</option>
+                <option value="Samsung Galaxy S24">Samsung Galaxy S24</option>
+              </optgroup>
+
+              <optgroup label="Google Pixel 系列">
+                <option value="Google Pixel 10 Pro">Google Pixel 10 Pro</option>
+                <option value="Google Pixel 10">Google Pixel 10</option>
+                <option value="Google Pixel 9 Pro">Google Pixel 9 Pro</option>
+                <option value="Google Pixel 9">Google Pixel 9</option>
+                <option value="Google Pixel 8a">Google Pixel 8a</option>
+              </optgroup>
+
+              <optgroup label="其他品牌">
+                <option value="Xiaomi 15">Xiaomi 15</option>
+                <option value="OPPO Find X8">OPPO Find X8</option>
+                <option value="Sony Xperia 1 VI">Sony Xperia 1 VI</option>
+                <option value="其他型號（下單前確認）">其他型號（下單前確認）</option>
+              </optgroup>
             </select>
 
-            <div class="step-label"><span>02</span><span>挑選底色</span></div>
-            <div class="case-colors" role="group" aria-label="手機殼底色">
-              <button class="color-choice is-selected" type="button" data-color="#e7a58d" aria-label="珊瑚粉" aria-pressed="true"><i></i><span>珊瑚粉</span></button>
-              <button class="color-choice" type="button" data-color="#b9c9ad" aria-label="鼠尾草綠" aria-pressed="false"><i></i><span>鼠尾草綠</span></button>
-              <button class="color-choice" type="button" data-color="#e8d7b8" aria-label="奶油米" aria-pressed="false"><i></i><span>奶油米</span></button>
-              <button class="color-choice" type="button" data-color="#c5bdd7" aria-label="霧紫" aria-pressed="false"><i></i><span>霧紫</span></button>
+            <div class="step-label">
+              <span>02</span><span>選擇殼款材質</span>
+            </div>
+            <div class="case-materials" role="group" aria-label="手機殼材質">
+              <button
+                class="material-choice is-selected"
+                type="button"
+                data-material="防摔霧面殼"
+                data-price="590"
+                aria-pressed="true"
+              >
+                <strong>防摔霧面殼</strong>
+                <small>NT$ 590</small>
+              </button>
+              <button
+                class="material-choice"
+                type="button"
+                data-material="MagSafe 磁吸款"
+                data-price="750"
+                aria-pressed="false"
+              >
+                <strong>MagSafe 磁吸</strong>
+                <small>NT$ 750</small>
+              </button>
+              <button
+                class="material-choice"
+                type="button"
+                data-material="抗黃透明殼"
+                data-price="620"
+                aria-pressed="false"
+              >
+                <strong>抗黃透明殼</strong>
+                <small>NT$ 620</small>
+              </button>
             </div>
 
-            <div class="step-label"><span>03</span><label for="photo-upload">上傳你的照片</label></div>
+            <div class="step-label"><span>03</span><span>挑選底色</span></div>
+            <div class="case-colors" role="group" aria-label="手機殼底色">
+              <button
+                class="color-choice is-selected"
+                type="button"
+                data-color="#e7a58d"
+                aria-label="珊瑚粉"
+                aria-pressed="true"
+              >
+                <i></i><span>珊瑚粉</span>
+              </button>
+              <button
+                class="color-choice"
+                type="button"
+                data-color="#b9c9ad"
+                aria-label="鼠尾草綠"
+                aria-pressed="false"
+              >
+                <i></i><span>鼠尾草綠</span>
+              </button>
+              <button
+                class="color-choice"
+                type="button"
+                data-color="#e8d7b8"
+                aria-label="奶油米"
+                aria-pressed="false"
+              >
+                <i></i><span>奶油米</span>
+              </button>
+              <button
+                class="color-choice"
+                type="button"
+                data-color="#c5bdd7"
+                aria-label="霧紫"
+                aria-pressed="false"
+              >
+                <i></i><span>霧紫</span>
+              </button>
+              <button
+                class="color-choice"
+                type="button"
+                data-color="#222222"
+                aria-label="曜石黑"
+                aria-pressed="false"
+              >
+                <i></i><span>曜石黑</span>
+              </button>
+            </div>
+
+            <div class="step-label">
+              <span>04</span><label for="photo-upload">上傳你的照片</label>
+            </div>
             <label class="upload-box" for="photo-upload">
               <input id="photo-upload" name="photo" type="file" accept="image/*" />
               <span class="upload-icon">↑</span>
-              <span><strong>點擊選擇照片</strong><small id="upload-status">支援 JPG、PNG，檔案不會上傳到伺服器</small></span>
+              <span>
+                <strong>點擊選擇照片</strong>
+                <small id="upload-status">支援 JPG、PNG，建議解析度 1000px 以上</small>
+              </span>
             </label>
 
-            <div class="customizer-bottom">
-              <div><span class="price-caption">客製手機殼</span><strong>NT$ 590</strong></div>
-              <button class="store-button store-button-dark add-cart-button" type="submit">加入購物袋 <span aria-hidden="true">＋</span></button>
+            <div class="step-label">
+              <span>05</span><label for="custom-text">加上專屬文字（選填）</label>
             </div>
-            <p class="demo-disclaimer">購物袋為展示示意，目前不會建立訂單或進行付款。</p>
+            <input
+              id="custom-text"
+              name="customText"
+              type="text"
+              maxlength="24"
+              placeholder="例如：Leo · 2026、keep going."
+              class="custom-text-input"
+            />
+
+            <div class="customizer-bottom">
+              <div>
+                <span class="price-caption" id="selected-material-label">防摔霧面殼</span>
+                <strong id="selected-price">NT$ 590</strong>
+              </div>
+              <button
+                class="store-button store-button-dark add-cart-button"
+                type="submit"
+              >
+                加入購物袋 <span aria-hidden="true">＋</span>
+              </button>
+            </div>
+            <p class="demo-disclaimer">
+              購物袋為展示示意，目前不會建立訂單或進行付款。
+            </p>
           </form>
         </div>
       </section>
 
       <section class="collection-section" id="collection">
         <div class="store-section-heading collection-heading">
-          <div><p class="store-eyebrow">THE CASE EDIT · 01—03</p><h2>還沒想好？<br />從喜歡的風格開始<span>。</span></h2></div>
+          <div>
+            <p class="store-eyebrow">THE CASE EDIT · 01—03</p>
+            <h2>還沒想好？<br />從喜歡的風格開始<span>。</span></h2>
+          </div>
           <p>先挑一個喜歡的方向，再加上你的照片與巧思。</p>
         </div>
         <div class="collection-grid">
           <article class="collection-card">
-            <div class="collection-image collection-flower"><span class="sample-case"><i></i><b>✿</b><small>little<br />things</small></span><span class="collection-index">01 / BLOOM</span></div>
-            <div class="collection-info"><div><h3>花花日記</h3><p>把每一天，留一點可愛。</p></div><strong>NT$ 590</strong></div>
-            <a href="#customize" class="collection-link">用這個風格開始 <span>↗</span></a>
+            <div class="collection-image collection-flower">
+              <span class="sample-case">
+                <i></i><b>✿</b><small>little<br />things</small>
+              </span>
+              <span class="collection-index">01 / BLOOM</span>
+            </div>
+            <div class="collection-info">
+              <div>
+                <h3>花花日記</h3>
+                <p>把每一天，留一點可愛。</p>
+              </div>
+              <strong>NT$ 590</strong>
+            </div>
+            <a
+              href="#customize"
+              class="collection-link"
+              data-preset-color="#e7a58d"
+              data-preset-text="little things"
+            >
+              用這個風格開始 <span>↗</span>
+            </a>
           </article>
           <article class="collection-card">
-            <div class="collection-image collection-sunset"><span class="sample-case"><i></i><b>☼</b><small>chase<br />the sun</small></span><span class="collection-index">02 / SLOW DAY</span></div>
-            <div class="collection-info"><div><h3>日落散步</h3><p>收藏一場溫柔的夕陽。</p></div><strong>NT$ 590</strong></div>
-            <a href="#customize" class="collection-link">用這個風格開始 <span>↗</span></a>
+            <div class="collection-image collection-sunset">
+              <span class="sample-case">
+                <i></i><b>☼</b><small>chase<br />the sun</small>
+              </span>
+              <span class="collection-index">02 / SLOW DAY</span>
+            </div>
+            <div class="collection-info">
+              <div>
+                <h3>日落散步</h3>
+                <p>收藏一場溫柔的夕陽。</p>
+              </div>
+              <strong>NT$ 590</strong>
+            </div>
+            <a
+              href="#customize"
+              class="collection-link"
+              data-preset-color="#e8d7b8"
+              data-preset-text="chase the sun"
+            >
+              用這個風格開始 <span>↗</span>
+            </a>
           </article>
           <article class="collection-card">
-            <div class="collection-image collection-type"><span class="sample-case"><i></i><b>YOU<br />DO<br />YOU.</b><small>say it<br />your way</small></span><span class="collection-index">03 / WORDS</span></div>
-            <div class="collection-info"><div><h3>文字宣言</h3><p>一句話，剛好代表你。</p></div><strong>NT$ 590</strong></div>
-            <a href="#customize" class="collection-link">用這個風格開始 <span>↗</span></a>
+            <div class="collection-image collection-type">
+              <span class="sample-case">
+                <i></i><b>YOU<br />DO<br />YOU.</b><small>say it<br />your way</small>
+              </span>
+              <span class="collection-index">03 / WORDS</span>
+            </div>
+            <div class="collection-info">
+              <div>
+                <h3>文字宣言</h3>
+                <p>一句話，剛好代表你。</p>
+              </div>
+              <strong>NT$ 590</strong>
+            </div>
+            <a
+              href="#customize"
+              class="collection-link"
+              data-preset-color="#222222"
+              data-preset-text="YOU DO YOU."
+            >
+              用這個風格開始 <span>↗</span>
+            </a>
           </article>
         </div>
       </section>
@@ -155,20 +425,62 @@
           <p class="store-eyebrow">A LITTLE GUIDE · 01—03</p>
           <h2>你的手機殼，<br />三步就有自己的樣子<span>。</span></h2>
           <div class="how-steps">
-            <article><span>01</span><div class="how-icon">▣</div><h3>選型號</h3><p>先確認手機型號，找到合適的尺寸。</p></article>
-            <article><span>02</span><div class="how-icon">↥</div><h3>放上照片</h3><p>上傳照片、選個顏色，調出喜歡的風格。</p></article>
-            <article><span>03</span><div class="how-icon">♡</div><h3>確認設計</h3><p>加入購物袋前，再檢查一次你的選擇。</p></article>
+            <article>
+              <span>01</span>
+              <div class="how-icon">▣</div>
+              <h3>選型號與材質</h3>
+              <p>先確認手機型號，選擇喜歡的防摔、透明或 MagSafe 磁吸款。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <div class="how-icon">↥</div>
+              <h3>放上照片與文字</h3>
+              <p>上傳照片、選個底色，再補上一句代表你的短語。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <div class="how-icon">♡</div>
+              <h3>確認設計</h3>
+              <p>加入購物袋前，再檢查一次型號、文字與預覽效果。</p>
+            </article>
           </div>
-          <a class="store-button store-button-dark" href="#customize">開始設計我的手機殼 <span aria-hidden="true">↗</span></a>
+          <a class="store-button store-button-dark" href="#customize">
+            開始設計我的手機殼 <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
 
-      <section class="store-faq">
-        <div class="faq-copy"><p class="store-eyebrow">GOOD TO KNOW</p><h2>下單前，<br />先確認這些小事<span>。</span></h2><p>挑選手機殼時，型號和照片都很重要。這裡先幫你整理好。</p></div>
+      <section class="store-faq" id="faq">
+        <div class="faq-copy">
+          <p class="store-eyebrow">GOOD TO KNOW</p>
+          <h2>下單前，<br />先確認這些小事<span>。</span></h2>
+          <p>挑選手機殼時，型號和照片畫質都很重要。這裡先幫你整理好。</p>
+        </div>
         <div class="faq-list">
-          <details><summary>怎麼確認手機型號？<span>＋</span></summary><p>可在手機「設定」中的「關於本機」查看型號名稱。型號尚未確認時，請先不要加入購物袋。</p></details>
-          <details><summary>上傳的照片會被儲存嗎？<span>＋</span></summary><p>目前此頁面是前端展示原型，圖片只在你的瀏覽器中做預覽，不會上傳或保存。</p></details>
-          <details><summary>現在可以直接付款嗎？<span>＋</span></summary><p>還不行。購物袋僅供操作示意，尚未串接訂單、配送或付款服務。</p></details>
+          <details>
+            <summary>怎麼確認手機型號？<span>＋</span></summary>
+            <p>
+              可在手機「設定」中的「關於本機」查看完整型號名稱。不同代數或 Pro / Plus 尺寸不相容，請務必確認後再加入購物袋。
+            </p>
+          </details>
+          <details>
+            <summary>上傳的照片需要多高的畫質？<span>＋</span></summary>
+            <p>
+              建議使用寬度 1000px 以上的原圖（避免直接使用通訊軟體壓縮過的截圖），印刷出來的細節與色彩會更清晰。
+            </p>
+          </details>
+          <details>
+            <summary>上傳的照片會被儲存嗎？<span>＋</span></summary>
+            <p>
+              目前此頁面是前端展示原型，圖片只在你的瀏覽器中做預覽，不會上傳或保存至伺服器。
+            </p>
+          </details>
+          <details>
+            <summary>現在可以直接付款嗎？<span>＋</span></summary>
+            <p>
+              還不行。購物袋僅供操作示意，尚未串接訂單、配送或付款服務。
+            </p>
+          </details>
         </div>
       </section>
     </main>
@@ -177,16 +489,43 @@
       <div class="footer-main">
         <a class="store-logo" href="#home">KKKcase<span>®</span></a>
         <p>把喜歡的日常，做成隨身風景。</p>
-        <a class="store-button store-button-light" href="#customize">設計你的手機殼 <span>↗</span></a>
+        <a class="store-button store-button-light" href="#customize">
+          設計你的手機殼 <span>↗</span>
+        </a>
       </div>
-      <div class="footer-bottom"><span>© 2026 KKKcase · 客製化手機殼</span><span>購物流程展示原型</span></div>
+      <div class="footer-bottom">
+        <span>© 2026 KKKcase · 客製化手機殼</span>
+        <span>購物流程展示原型</span>
+      </div>
     </footer>
 
     <div class="cart-backdrop" id="cart-backdrop" hidden></div>
-    <aside class="cart-panel" id="cart-panel" aria-label="購物袋" aria-hidden="true">
-      <div class="cart-heading"><div><p class="store-eyebrow">YOUR BAG</p><h2>購物袋 <span class="cart-count">0</span></h2></div><button class="cart-close" type="button" aria-label="關閉購物袋">×</button></div>
-      <div class="cart-items" aria-live="polite"><p class="cart-empty">購物袋還是空的。<br />做一個專屬於你的手機殼吧。</p></div>
-      <div class="cart-footer"><p>目前為展示示意，不會建立訂單或付款。</p><a class="store-button store-button-dark" href="#customize">繼續設計 <span>↗</span></a></div>
+    <aside
+      class="cart-panel"
+      id="cart-panel"
+      aria-label="購物袋"
+      aria-hidden="true"
+    >
+      <div class="cart-heading">
+        <div>
+          <p class="store-eyebrow">YOUR BAG</p>
+          <h2>購物袋 <span class="cart-count">0</span></h2>
+        </div>
+        <button class="cart-close" type="button" aria-label="關閉購物袋">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" aria-live="polite">
+        <p class="cart-empty">
+          購物袋還是空的。<br />做一個專屬於你的手機殼吧。
+        </p>
+      </div>
+      <div class="cart-footer">
+        <p>目前為展示示意，不會建立訂單或付款。</p>
+        <a class="store-button store-button-dark" href="#customize">
+          繼續設計 <span>↗</span>
+        </a>
+      </div>
     </aside>
     <div class="store-toast" role="status" aria-live="polite"></div>
   </body>
