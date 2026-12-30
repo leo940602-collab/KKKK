@@ -308,6 +308,7 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .color-choice[data-color="#b9c9ad"] i { --swatch: #b9c9ad; }
 .color-choice[data-color="#e8d7b8"] i { --swatch: #e8d7b8; }
 .color-choice[data-color="#c5bdd7"] i { --swatch: #c5bdd7; }
+.color-choice[data-color="#222222"] i { --swatch: #222222; }
 .upload-box { display: flex; min-height: 72px; align-items: center; gap: 13px; padding: 12px 15px; border: 1px dashed #c9c1b6; border-radius: 7px; background: #fbfaf7; cursor: pointer; }
 .upload-box:hover { border-color: var(--accent); }
 .upload-box input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
@@ -401,6 +402,112 @@ a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible
 .store-toast.is-visible { opacity: 1; transform: translateY(0); }
 body.cart-open { overflow: hidden; }
 
+/* 新增：材質選擇、文字輸入框、預覽文字與多品牌鏡頭 */
+.case-materials {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.material-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 54px;
+  padding: 8px 6px;
+  border: 1px solid #e6e1d8;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: border-color 160ms ease, background 160ms ease;
+}
+
+.material-choice strong { font-size: 0.74rem; }
+.material-choice small { color: var(--muted); font-size: 0.68rem; }
+.material-choice.is-selected { border-color: var(--ink); background: #fbfaf6; }
+
+.custom-text-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid #ded9cf;
+  border-radius: 6px;
+  background: white;
+  color: var(--ink);
+  font-size: 0.82rem;
+}
+
+.custom-text-input:focus { outline: none; border-color: var(--accent); }
+
+.preview-custom-text {
+  position: absolute;
+  z-index: 3;
+  right: 8px;
+  bottom: 16px;
+  left: 8px;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-shadow: 0 2px 6px rgb(0 0 0 / 45%);
+  word-break: break-word;
+  pointer-events: none;
+}
+
+.preview-tools {
+  position: absolute;
+  z-index: 4;
+  top: 20px;
+  right: 20px;
+}
+
+.preview-clear-btn {
+  padding: 6px 12px;
+  border: 1px solid #d8d2c8;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 90%);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.preview-clear-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.preview-case.is-samsung .preview-camera {
+  top: 16px;
+  left: 16px;
+  display: flex;
+  width: 28px;
+  height: auto;
+  flex-direction: column;
+  gap: 6px;
+  padding: 4px;
+  background: transparent;
+}
+
+.preview-case.is-samsung .preview-camera i { width: 20px; }
+
+.preview-case.is-pixel .preview-camera {
+  top: 26px;
+  left: 0;
+  display: flex;
+  width: 100%;
+  height: 36px;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 12px;
+  border-radius: 0;
+  background: rgb(57 57 52 / 85%);
+}
+
+.preview-case.is-pixel .preview-camera i { width: 18px; border-width: 3px; }
+
 @media (max-width: 850px) {
   .store-nav, .store-hero { width: min(100% - 40px, 700px); }
   .store-nav { height: 68px; }
@@ -467,6 +574,7 @@ body.cart-open { overflow: hidden; }
   .preview-caption { font-size: 0.65rem; }
   .customizer-controls { padding: 26px 20px 23px; }
   .step-label:not(:first-child) { margin-top: 22px; }
+  .case-materials { grid-template-columns: 1fr; }
   .color-choice { min-height: 42px; font-size: 0.7rem; }
   .upload-box small { font-size: 0.68rem; }
   .demo-disclaimer { font-size: 0.68rem; }
